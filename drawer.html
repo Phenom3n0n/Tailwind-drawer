@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drawer</title>
+    <link rel="stylesheet" href="drawer.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="dashboard"><button>open drawer</button></div>
+    <form
+      class="drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+    >
+      <div class="top-drawer">
+        <div class="blue">
+          <div class="new-project-and-close">
+            <h1 id="drawer-title">New Project</h1>
+            <span class="material-symbols-outlined"> close </span>
+          </div>
+          <div class="get-started">
+            <p>
+              Get started by filling in the infomation below to create your new
+              project
+            </p>
+          </div>
+        </div>
+        <div class="input-groups">
+          <div class="input-group">
+            <label for="projectname">Project name</label
+            ><input type="text" name="projectname" id="projectname" />
+          </div>
+          <div class="input-group">
+            <label for="description">Description</label
+            ><textarea id="description name=description"></textarea>
+          </div>
+        </div>
+        <div class="teams-and-privacy">
+          <div class="teams">
+            <div class="teams-title"><p>Team Members</p></div>
+            <div class="avatars">
+              <div class="avatar"><img src="./HH-image/person1.jpg" /></div>
+              <div class="avatar"><img src="./HH-image/person2.jpg" /></div>
+              <div class="avatar"><img src="./HH-image/person3.jpg" /></div>
+              <div class="avatar"><img src="./HH-image/person4.jpg" /></div>
+              <div class="avatar"><img src="./HH-image/ppic.jpg" /></div>
+              <div class="avatar-icon">+</div>
+            </div>
+          </div>
+          <div class="privacy">
+            <div class="teams-title"><p>Privacy</p></div>
+            <div class="radio-input-group">
+              <input type="radio" name="privacy id="public"
+              value="public-access"/>
+              <label for="public">Public Access</label>
+              <p>Everyone with the link will see this project.</p>
+            </div>
+            <div class="radio-input-group">
+              <input type="radio" name="public id="privacy" vlaue="private"/>
+              <label>Private to project Members</label>
+              <p>only members of this project will be able to access.</p>
+            </div>
+
+            <div class="radio-input-group">
+              <input type="radio" name="public id="you" vlaue="public-access"/>
+              <label for="you">Private to you</label>
+              <p>You are the only one able to access this.</p>
+            </div>
+          </div>
+        </div>
+        <div class="divider"></div>
+
+        <div class="share">
+          <div class="copy-link">
+            <span class="material-symbols-outlined">link</span>
+            <a href="#">Copy link</a>
+          </div>
+
+          <div class="learn-more">
+            <span class="material-symbols-outlined">help</span>
+            <p>Learn more about sharing</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="divider2"></div>
+
+      <div class="bottom-drawer">
+        <div class="buttons">
+          <button class="cancel">Cancel</button>
+          <button class="save">Save</button>
+        </div>
+      </div>
+    </form>
+  </body>
+</html>
